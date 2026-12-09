@@ -1,0 +1,35 @@
+
+@use 'defaults.scss';
+@use 'shared.scss';
+
+:root {
+	--dtaf-handle_border: 1px solid var(--bs-primary-base);
+	--dtaf-handle_background: var(--bs-primary-base);
+
+	--dtaf-list_box-shadow: var(--bs-box-shadow);
+	--dtaf-list_background: var(--bs-bg-body);
+	--dtaf-list_border: var(--bs-border-width) solid var(--bs-border-color-translucent);
+  	--dtaf-list_border-radius: var(--bs-radius-5);
+	--dtaf-list_padding-top-closeable: 3.5em;
+
+	--dtaf-outline_background-color: var(--bs-primary-base);
+
+	--dtaf-background_background: rgba(0, 0, 0, 0.5);
+	--dtaf-background_z-index: 1050;
+}
+
+div.dtaf-list {
+	div.dtaf-question {
+		input[type=number] {
+			padding: 6px;
+			width: 60px;
+			margin: -2px 0;
+		}
+	}
+
+	.btn-close {
+		position: absolute;
+		top: 15px;
+		right: 30px;
+	}
+}

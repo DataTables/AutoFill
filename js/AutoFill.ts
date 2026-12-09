@@ -164,7 +164,7 @@ export default class AutoFill {
 	};
 
 	/** AutoFill version */
-	static version = '3.1.3';
+	static version = '3.1.4';
 
 	/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 	 * Public methods (exposed via the DataTables API below)

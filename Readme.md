@@ -1,6 +1,6 @@
 # AutoFill
 
-AutoFill adds an Excel data fill like option to a DataTable to click and drag over multiple cells, filling in information over the selected cells and incrementing numbers as needed.
+AutoFill adds an Excel data fill like option to [DataTables](https://datatables.net/) so you can click and drag over multiple cells, filling in information over the selected cells including incrementing numbers as needed.
 
 
 ## Installation

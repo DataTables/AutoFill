@@ -5,12 +5,11 @@ AutoFill adds an Excel data fill like option to [DataTables](https://datatables.
 
 ## Installation
 
-To use AutoFill the best way to obtain the software is to use the [DataTables download builder](https://datatables.net/download). You can also include the individual files from the [DataTables CDN](https://cdn.datatables.net). See the [documentation](http://datatables.net/manual/extensions/autofill/) for full details.
+The primary way to obtain AutoFill is to use the [DataTables download builder](//datatables.net/download/) and select the "AutoFill" option, along with any other components (and styling) you want to use in your tables.
 
+The download builder provides instructions for how to use the software via the [DataTables CDN](https://cdn.datatables.net), or via a package manager such as NPM ([`datatables.net-autofill`](https://www.npmjs.com/package/datatables.net-autofill)).
 
-## NPM
-
-If you prefer to use a package manager such as NPM, distribution repositories are available with software built from this repository under the name `datatables.net-autofill`. Styling packages for Bootstrap, Foundation and other styling libraries are also available by adding a suffix to the package name. Again, use the [DataTables download builder](https://datatables.net/download) to obtain the list of packages you should install and use in your project.
+See the [documentation](https://datatables.net/manual/extensions/autofill/installation) for full details.
 
 
 ## Basic usage
